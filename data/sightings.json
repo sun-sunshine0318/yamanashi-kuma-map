@@ -1,7 +1,23 @@
 {
-  "updated_at": "2026-11-30T08:01:37.448Z",
-  "count": 1632,
+  "updated_at": "2026-11-30T08:31:21.325Z",
+  "count": 1633,
   "sightings": [
+    {
+      "id": "2127317847693304299",
+      "pref": "山梨県",
+      "type": "sighting",
+      "posted_at": "2026-11-30T08:24:33.000Z",
+      "sighted_at": "2026-11-29T21:30:00+09:00",
+      "municipality": "市川三郷町",
+      "place_text": "市川大門",
+      "landmark": "市川中学校付近 https://t.co/UPvgDljWfn",
+      "summary": "市川中学校付近 https://t.co/UPvgDljWfnで目撃",
+      "raw_text": "目撃日時に誤りがありましたので訂正いたします。\n\n市川三郷町において、以下のとおりツキノワグマの目撃情報がありました。\n・目撃日時：令和8年11月29日　午後9時30分頃\n・目撃場所：市川三郷町 市川大門地内　市川中学校付近 https://t.co/UPvgDljWfn",
+      "lat": 35.556179,
+      "lng": 138.505188,
+      "precision": "place",
+      "source_url": "https://x.com/yamanashishizen/status/2127317847693304299"
+    },
     {
       "id": "2127309227412836850",
       "pref": "山梨県",
