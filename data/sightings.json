@@ -1,7 +1,23 @@
 {
-  "updated_at": "2026-11-30T08:31:21.325Z",
-  "count": 1633,
+  "updated_at": "2026-12-02T01:45:51.249Z",
+  "count": 1636,
   "sightings": [
+    {
+      "id": "2127939086833066463",
+      "pref": "山梨県",
+      "type": "sighting",
+      "posted_at": "2026-12-02T01:33:08.000Z",
+      "sighted_at": "2026-11-30",
+      "municipality": "南部町",
+      "place_text": "井出",
+      "landmark": "JR井出駅付近",
+      "summary": "JR井出駅付近で目撃",
+      "raw_text": "南部町において、以下のとおりツキノワグマの目撃情報がありました。\n・目撃日時：令和8年11月30日　正午頃\n・目撃場所：南部町 井出地内　JR井出駅付近",
+      "lat": 35.260216,
+      "lng": 138.501328,
+      "precision": "place",
+      "source_url": "https://x.com/yamanashishizen/status/2127939086833066463"
+    },
     {
       "id": "2127317847693304299",
       "pref": "山梨県",
@@ -33,6 +49,22 @@
       "lng": 139.116623,
       "precision": "place",
       "source_url": "https://x.com/yamanashishizen/status/2127309227412836850"
+    },
+    {
+      "id": "2127939050913079486",
+      "pref": "山梨県",
+      "type": "trace",
+      "posted_at": "2026-12-02T01:32:59.000Z",
+      "sighted_at": "2026-11-29T14:00:00+09:00",
+      "municipality": "南部町",
+      "place_text": "成島",
+      "landmark": "篠井内日出一宮神社下社から南へ約100m付近",
+      "summary": "篠井内日出一宮神社下社から南へ約100m付近で痕跡を発見",
+      "raw_text": "南部町において、以下のとおりツキノワグマの痕跡情報がありました。\n・発見日時：令和8年11月29日　午後2時00分頃\n・発見場所：南部町 成島地内　篠井内日出一宮神社下社から南へ約100m付近",
+      "lat": 35.269028,
+      "lng": 138.399307,
+      "precision": "place",
+      "source_url": "https://x.com/yamanashishizen/status/2127939050913079486"
     },
     {
       "id": "2127308942862938392",
@@ -81,6 +113,22 @@
       "lng": 138.938126,
       "precision": "place",
       "source_url": "https://x.com/yamanashishizen/status/2126469366774657531"
+    },
+    {
+      "id": "2127938942829990363",
+      "pref": "山梨県",
+      "type": "sighting",
+      "posted_at": "2026-12-02T01:32:33.000Z",
+      "sighted_at": "2026-11-26T23:00:00+09:00",
+      "municipality": "上野原市",
+      "place_text": "島田地区鶴島",
+      "landmark": "琴平神社から北へ約250m付近",
+      "summary": "琴平神社から北へ約250m付近で目撃",
+      "raw_text": "上野原市において、以下のとおりツキノワグマの目撃情報がありました。\n・目撃日時：令和8年11月26日　午後11時00分頃\n・目撃場所：上野原市 島田地区鶴島地内　琴平神社から北へ約250m付近",
+      "lat": 35.602837,
+      "lng": 139.116623,
+      "precision": "place",
+      "source_url": "https://x.com/yamanashishizen/status/2127938942829990363"
     },
     {
       "id": "2127200845125353521",
