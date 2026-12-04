@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-03T08:01:43.945Z",
-  "count": 1637,
+  "updated_at": "2026-12-04T06:01:29.294Z",
+  "count": 1645,
   "sightings": [
     {
       "id": "2128397859938828573",
@@ -19,6 +19,21 @@
       "source_url": "https://x.com/yamanashishizen/status/2128397859938828573"
     },
     {
+      "id": "nagano-8cb9f2e4e9ba",
+      "pref": "長野県",
+      "type": "sighting",
+      "posted_at": "2026-12-04T15:01:27+09:00",
+      "sighted_at": "2026-11-30T07:30:00+09:00",
+      "municipality": "南木曽町",
+      "place_text": "",
+      "summary": "里地で目撃（成獣・1頭）：7:30頃目撃。道を横切った。",
+      "raw_text": "2026/11/30 南木曽町 里地 目撃 成獣 １頭 7:30頃目撃。道を横切った。",
+      "lat": 35.603611,
+      "lng": 137.608887,
+      "precision": "municipality",
+      "source_url": "https://www.pref.nagano.lg.jp/shinrin/sangyo/ringyo/choju/joho/kuma-map.html"
+    },
+    {
       "id": "2127939086833066463",
       "pref": "山梨県",
       "type": "sighting",
@@ -33,6 +48,21 @@
       "lng": 138.501328,
       "precision": "place",
       "source_url": "https://x.com/yamanashishizen/status/2127939086833066463"
+    },
+    {
+      "id": "nagano-b7597db0f4a0",
+      "pref": "長野県",
+      "type": "sighting",
+      "posted_at": "2026-12-04T15:01:27+09:00",
+      "sighted_at": "2026-11-30",
+      "municipality": "筑北村",
+      "place_text": "",
+      "summary": "里地で目撃（幼獣・2頭）：自動車で走行中、子グマ２頭を目撃した。",
+      "raw_text": "2026/11/30 筑北村 里地 目撃 幼獣 ２頭 自動車で走行中、子グマ２頭を目撃した。",
+      "lat": 36.402695,
+      "lng": 138.011688,
+      "precision": "municipality",
+      "source_url": "https://www.pref.nagano.lg.jp/shinrin/sangyo/ringyo/choju/joho/kuma-map.html"
     },
     {
       "id": "2127317847693304299",
@@ -81,6 +111,21 @@
       "lng": 138.399307,
       "precision": "place",
       "source_url": "https://x.com/yamanashishizen/status/2127939050913079486"
+    },
+    {
+      "id": "nagano-59ff64c3cd49",
+      "pref": "長野県",
+      "type": "sighting",
+      "posted_at": "2026-12-04T15:01:27+09:00",
+      "sighted_at": "2026-11-29T11:10:00+09:00",
+      "municipality": "軽井沢町",
+      "place_text": "",
+      "summary": "林内で目撃（成獣・1頭）：11:10頃、庭で川沿いを逃避する1頭を目撃する。クリ糞を確認する。",
+      "raw_text": "2026/11/29 軽井沢町 林内 目撃 成獣 １頭 11:10頃、庭で川沿いを逃避する1頭を目撃する。クリ糞を確認する。",
+      "lat": 36.348331,
+      "lng": 138.596954,
+      "precision": "municipality",
+      "source_url": "https://www.pref.nagano.lg.jp/shinrin/sangyo/ringyo/choju/joho/kuma-map.html"
     },
     {
       "id": "2127308942862938392",
@@ -211,6 +256,51 @@
       "source_url": "https://x.com/yamanashishizen/status/2127201041649443192"
     },
     {
+      "id": "nagano-a27200624263",
+      "pref": "長野県",
+      "type": "sighting",
+      "posted_at": "2026-12-04T15:01:27+09:00",
+      "sighted_at": "2026-11-26T07:00:00+09:00",
+      "municipality": "軽井沢町",
+      "place_text": "",
+      "summary": "林内で目撃（成獣・1頭）：7:00頃、家の裏手で1頭を目撃、直ちに逃避した。",
+      "raw_text": "2026/11/26 軽井沢町 林内 目撃 成獣 １頭 7:00頃、家の裏手で1頭を目撃、直ちに逃避した。",
+      "lat": 36.348331,
+      "lng": 138.596954,
+      "precision": "municipality",
+      "source_url": "https://www.pref.nagano.lg.jp/shinrin/sangyo/ringyo/choju/joho/kuma-map.html"
+    },
+    {
+      "id": "nagano-fd380602024c",
+      "pref": "長野県",
+      "type": "sighting",
+      "posted_at": "2026-12-04T15:01:27+09:00",
+      "sighted_at": "2026-11-25T08:00:00+09:00",
+      "municipality": "軽井沢町",
+      "place_text": "",
+      "summary": "林内で目撃（成獣・1頭）：8:00頃、玄関先にいて、こちらを見て逃避した。",
+      "raw_text": "2026/11/25 軽井沢町 林内 目撃 成獣 １頭 8:00頃、玄関先にいて、こちらを見て逃避した。",
+      "lat": 36.348331,
+      "lng": 138.596954,
+      "precision": "municipality",
+      "source_url": "https://www.pref.nagano.lg.jp/shinrin/sangyo/ringyo/choju/joho/kuma-map.html"
+    },
+    {
+      "id": "nagano-b710fbdcfe83",
+      "pref": "長野県",
+      "type": "sighting",
+      "posted_at": "2026-12-04T15:01:27+09:00",
+      "sighted_at": "2026-11-25T07:00:00+09:00",
+      "municipality": "長野市",
+      "place_text": "",
+      "summary": "里地で目撃（成獣・1頭）：7:00頃　住宅の前を通り中社ゲレンデ方向へ行った。",
+      "raw_text": "2026/11/25 長野市 里地 目撃 成獣 １頭 7:00頃　住宅の前を通り中社ゲレンデ方向へ行った。",
+      "lat": 36.648537,
+      "lng": 138.194824,
+      "precision": "municipality",
+      "source_url": "https://www.pref.nagano.lg.jp/shinrin/sangyo/ringyo/choju/joho/kuma-map.html"
+    },
+    {
       "id": "2125741829635318116",
       "pref": "山梨県",
       "type": "sighting",
@@ -241,6 +331,36 @@
       "lng": 138.834488,
       "precision": "place",
       "source_url": "https://x.com/yamanashishizen/status/2125380094965555285"
+    },
+    {
+      "id": "nagano-31fe63019641",
+      "pref": "長野県",
+      "type": "sighting",
+      "posted_at": "2026-12-04T15:01:27+09:00",
+      "sighted_at": "2026-11-23T18:35:00+09:00",
+      "municipality": "軽井沢町",
+      "place_text": "",
+      "summary": "里地で目撃（1頭）：18:35 駐車場付近で目撃し、北側に逃避した。",
+      "raw_text": "2026/11/23 軽井沢町 里地 目撃 不明 １頭 18:35 駐車場付近で目撃し、北側に逃避した。",
+      "lat": 36.348331,
+      "lng": 138.596954,
+      "precision": "municipality",
+      "source_url": "https://www.pref.nagano.lg.jp/shinrin/sangyo/ringyo/choju/joho/kuma-map.html"
+    },
+    {
+      "id": "nagano-e0b505247898",
+      "pref": "長野県",
+      "type": "sighting",
+      "posted_at": "2026-12-04T15:01:27+09:00",
+      "sighted_at": "2026-11-23T18:30:00+09:00",
+      "municipality": "軽井沢町",
+      "place_text": "",
+      "summary": "里地で目撃（1頭）：18:30頃、西側に駆け去る1頭を目撃した(18:35同一個体）",
+      "raw_text": "2026/11/23 軽井沢町 里地 目撃 不明 １頭 18:30頃、西側に駆け去る1頭を目撃した(18:35同一個体）",
+      "lat": 36.348331,
+      "lng": 138.596954,
+      "precision": "municipality",
+      "source_url": "https://www.pref.nagano.lg.jp/shinrin/sangyo/ringyo/choju/joho/kuma-map.html"
     },
     {
       "id": "2125380465888792980",
